@@ -1,35 +1,131 @@
 ---
 import '../styles/global.css';
-import { property } from '../data/property';
-const { title=property.title, description=property.description } = Astro.props;
+import { property, faqs } from '../data/property';
+
+const { title = property.title, description = property.description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL('/images/fasad-rumah-dijual-cimahi.jpg', Astro.site);
+const ogImage = new URL('/og-image.jpg', Astro.site);
+const heroImage = new URL('/images/fasad-rumah-dijual-cimahi.jpg', Astro.site);
+const videoUrl = new URL('/video/tour-rumah.mp4', Astro.site);
+const today = new Date().toISOString().slice(0, 10);
+
 const schema = {
- "@context":"https://schema.org","@graph":[
-  {"@type":"RealEstateListing","name":title,"description":description,"url":canonical.href,
-   "image":[ogImage.href],"datePosted":new Date().toISOString().slice(0,10),
-   "offers":{"@type":"Offer","price":property.priceIDR,"priceCurrency":"IDR","availability":"https://schema.org/InStock"},
-   "about":{"@type":"SingleFamilyResidence","numberOfBedrooms":property.beds,"numberOfBathroomsTotal":property.baths,
-     "floorSize":{"@type":"QuantitativeValue","value":property.buildingArea,"unitCode":"MTK"},
-     "address":{"@type":"PostalAddress","addressLocality":property.city,"addressRegion":property.region,"postalCode":property.postalCode,"addressCountry":"ID"},
-     "geo":{"@type":"GeoCoordinates","latitude":property.lat,"longitude":property.lng}}},
-  {"@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Apakah rumah di Bandung ini siap huni?","acceptedAnswer":{"@type":"Answer","text":"Ya, rumah terawat dan siap huni dengan ruang tamu, ruang keluarga, kamar utama, kamar mandi shower rain dan water heater, carport berkanopi, serta taman belakang private."}},
-    {"@type":"Question","name":"Bagaimana cara survei rumah ini?","acceptedAnswer":{"@type":"Answer","text":"Klik tombol WhatsApp untuk info harga, alamat lengkap, legalitas, dan jadwal survei langsung dengan pemilik."}},
-    {"@type":"Question","name":"Apakah bisa KPR?","acceptedAnswer":{"@type":"Answer","text":"Pembelian dapat dibantu proses KPR bank sesuai persetujuan bank dan kelengkapan dokumen pembeli. Gunakan kalkulator KPR di halaman ini untuk estimasi cicilan."}}
-  ]}
- ]};
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "RealEstateListing",
+      "name": title,
+      "description": description,
+      "url": canonical.href,
+      "image": [ogImage.href, heroImage.href],
+      "datePosted": "2026-12-22",
+      "dateModified": today,
+      "offers": {
+        "@type": "Offer",
+        "price": property.priceIDR,
+        "priceCurrency": "IDR",
+        "availability": "https://schema.org/InStock",
+        "url": canonical.href,
+        "seller": {
+          "@type": "Person",
+          "name": "Pemilik Langsung"
+        }
+      },
+      "about": {
+        "@type": "SingleFamilyResidence",
+        "name": "Rumah Alam Asri Residence Cimahi Utara",
+        "numberOfBedrooms": property.beds,
+        "numberOfBathroomsTotal": property.baths,
+        "yearBuilt": property.built,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": property.buildingArea,
+          "unitCode": "MTK"
+        },
+        "lotSize": {
+          "@type": "QuantitativeValue",
+          "value": property.landArea,
+          "unitCode": "MTK"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": property.address,
+          "addressLocality": property.city,
+          "addressRegion": property.region,
+          "postalCode": property.postalCode,
+          "addressCountry": "ID"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": property.lat,
+          "longitude": property.lng
+        },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Sertifikat Hak Milik (SHM)", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Carport Berkanopi Luas", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Taman Belakang Private", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Renovasi 2026 & Furnished Sebagian", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Listrik 4400 Watt & Air Artesis", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Water Heater & Shower Rain", "value": true }
+        ]
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Video Tour Rumah Dijual di Alam Asri Residence Cimahi Utara",
+      "description": "Tur interior dan eksterior rumah siap huni LT 163 m² LB 130 m² di Citeureup, Cimahi Utara, sekitar 500 m dari Pemkot Cimahi.",
+      "thumbnailUrl": [ogImage.href],
+      "contentUrl": videoUrl.href,
+      "uploadDate": "2026-12-22"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(([q, a]) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": a
+        }
+      }))
+    }
+  ]
+};
 ---
-<!doctype html><html lang="id"><head>
-<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>{title}</title><meta name="description" content={description}/>
-<link rel="canonical" href={canonical}/><meta name="robots" content="index,follow,max-image-preview:large"/>
-<meta property="og:type" content="website"/><meta property="og:locale" content="id_ID"/>
-<meta property="og:title" content={title}/><meta property="og:description" content={description}/>
-<meta property="og:url" content={canonical}/><meta property="og:image" content={ogImage}/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="geo.region" content="ID-JB"/><meta name="geo.placename" content="Bandung"/>
-<meta name="geo.position" content={`${property.lat};${property.lng}`}/><meta name="ICBM" content={`${property.lat}, ${property.lng}`}/>
-<link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.jpg" fetchpriority="high"/>
-<script type="application/ld+json" set:html={JSON.stringify(schema)} />
-</head><body class="bg-stone-50 text-stone-900 antialiased"><slot/></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="JualRumahCimahi" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Jual Rumah Cimahi Utara Alam Asri Residence LT 163 m² LB 130 m² SHM Rp1,6 M Nego" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content="Rumah dijual di Alam Asri Residence Cimahi Utara LT 163 SHM" />
+
+  <meta name="geo.region" content="ID-JB" />
+  <meta name="geo.placename" content={`${property.district}, ${property.city}`} />
+  <meta name="geo.position" content={`${property.lat};${property.lng}`} />
+  <meta name="ICBM" content={`${property.lat}, ${property.lng}`} />
+
+  <link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.jpg" fetchpriority="high" />
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased"><slot /></body>
+</html>

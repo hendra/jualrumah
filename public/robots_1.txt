@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://jualrumahcimahi.nicholash3ndra.workers.dev/sitemap-index.xml

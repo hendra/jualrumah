@@ -1,9 +1,9 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
-// GANTI domain final Anda di sini (wajib untuk canonical, OG, sitemap)
+// Domain final (wajib untuk canonical, OG, sitemap)
 export default defineConfig({
-  site: 'https://rumahdijualbandung.id',
+  site: 'https://jualrumahcimahi.nicholash3ndra.workers.dev',
   integrations: [sitemap()],
   vite: { plugins: [tailwindcss()] },
   compressHTML: true,

@@ -1,3 +1,19 @@
 User-agent: *
 Allow: /
-Sitemap: https://rumahdijualbandung.id/sitemap-index.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Codex-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://jualrumahcimahi.nicholash3ndra.workers.dev/sitemap-index.xml
