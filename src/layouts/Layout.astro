@@ -5,7 +5,7 @@ import { property, faqs } from '../data/property';
 const { title = property.title, description = property.description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL('/og-image.jpg', Astro.site);
-const heroImage = new URL('/images/fasad-rumah-dijual-cimahi.jpg', Astro.site);
+const heroImage = new URL('/images/fasad-rumah-dijual-cimahi.webp', Astro.site);
 const videoUrl = new URL('/video/tour-rumah.mp4', Astro.site);
 const today = new Date().toISOString().slice(0, 10);
 
@@ -97,6 +97,7 @@ const schema = {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
@@ -124,7 +125,7 @@ const schema = {
   <meta name="geo.position" content={`${property.lat};${property.lng}`} />
   <meta name="ICBM" content={`${property.lat}, ${property.lng}`} />
 
-  <link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.webp" type="image/webp" fetchpriority="high" />
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 </head>
 <body class="bg-stone-50 text-stone-900 antialiased"><slot /></body>

@@ -6,5 +6,6 @@ export default defineConfig({
   site: 'https://jualrumahcimahi.nicholash3ndra.workers.dev',
   integrations: [sitemap()],
   vite: { plugins: [tailwindcss()] },
+  build: { inlineStylesheets: 'always' },
   compressHTML: true,
 });

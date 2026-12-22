@@ -2,15 +2,15 @@
 import Layout from '../layouts/Layout.astro';
 import { property, DEFAULT_WA_MSG, WA_ENCODED, faqs } from '../data/property';
 const gallery = [
-  ["fasad-rumah-dijual-cimahi.jpg","Fasad & Carport","Carport berkanopi luas, hadap timur, matahari pagi masuk"],
-  ["ruang-tamu-rumah-cimahi.jpg","Ruang Tamu","Terang, ber-AC, siap terima tamu"],
-  ["ruang-tamu-panel-kayu.jpg","Ruang Tamu Panel Kayu","Panel kayu vertikal memberi kesan hangat"],
-  ["ruang-keluarga-workspace.jpg","Ruang Keluarga & WFH","Area kerja dua monitor menyatu ruang keluarga"],
-  ["ruang-keluarga-dapur.jpg","Ruang Keluarga & Dapur","Alur masak, makan, dan berkumpul tanpa sekat pengap"],
-  ["kamar-utama.jpg","Kamar Utama","Panel TV kayu dan meja rias, furnished sebagian"],
-  ["taman-belakang-private.jpg","Taman Belakang Private","Bonus LT 163: ruang hijau untuk kopi pagi dan BBQ"],
-  ["wastafel-kamar-mandi.jpg","Area Wastafel","Kabinet dan cermin besar, rapi seperti hotel"],
-  ["shower-rain-water-heater.jpg","Kamar Mandi","Shower rain dan water heater listrik"],
+  ["fasad-rumah-dijual-cimahi.webp","Fasad & Carport","Carport berkanopi luas, hadap timur, matahari pagi masuk"],
+  ["ruang-tamu-rumah-cimahi.webp","Ruang Tamu","Terang, ber-AC, siap terima tamu"],
+  ["ruang-tamu-panel-kayu.webp","Ruang Tamu Panel Kayu","Panel kayu vertikal memberi kesan hangat"],
+  ["ruang-keluarga-workspace.webp","Ruang Keluarga & WFH","Area kerja dua monitor menyatu ruang keluarga"],
+  ["ruang-keluarga-dapur.webp","Ruang Keluarga & Dapur","Alur masak, makan, dan berkumpul tanpa sekat pengap"],
+  ["kamar-utama.webp","Kamar Utama","Panel TV kayu dan meja rias, furnished sebagian"],
+  ["taman-belakang-private.webp","Taman Belakang Private","Bonus LT 163: ruang hijau untuk kopi pagi dan BBQ"],
+  ["wastafel-kamar-mandi.webp","Area Wastafel","Kabinet dan cermin besar, rapi seperti hotel"],
+  ["shower-rain-water-heater.webp","Kamar Mandi","Shower rain dan water heater listrik"],
 ];
 const specs = [
   ["Harga","Rp1.600.000.000 (nego)"],["Sertifikat","SHM"],
@@ -40,7 +40,7 @@ const specs = [
 <main>
 <!-- HERO -->
 <section class="relative grid min-h-[100svh] items-end overflow-hidden">
-  <img src="/images/fasad-rumah-dijual-cimahi.jpg" alt="Jual rumah Cimahi Utara Alam Asri Residence LT 163 SHM fasad carport luas" width="1280" height="960" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" />
+  <img src="/images/fasad-rumah-dijual-cimahi.webp" alt="Jual rumah Cimahi Utara Alam Asri Residence LT 163 SHM fasad carport luas" width="1280" height="960" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" />
   <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10"></div>
   <div class="relative mx-auto w-full max-w-6xl px-5 pb-14 pt-24 text-white md:pb-16 md:pt-36">
     <div class="flex flex-wrap gap-2 text-xs font-black tracking-widest">
@@ -121,13 +121,13 @@ const specs = [
     <p class="font-black tracking-widest text-emerald-700">GALERI &amp; VIDEO TOUR</p>
     <h2 class="mt-2 text-4xl font-black tracking-tight md:text-5xl">Lihat sendiri, ini bukan rumah kosong yang dingin.</h2>
     <p class="mt-4 max-w-3xl text-lg text-stone-600">Setiap ruang sudah tertata: panel kayu hangat, pencahayaan alami, AC, dan sirkulasi yang membuat rumah terasa lega sejak pintu dibuka. Klik foto untuk memperbesar.</p>
-    <video class="mt-10 aspect-video w-full rounded-3xl bg-stone-900 object-cover shadow-2xl" controls preload="metadata" poster="/images/fasad-rumah-dijual-cimahi.jpg">
+    <video class="mt-10 aspect-video w-full rounded-3xl bg-stone-900 object-cover shadow-2xl" controls preload="metadata" poster="/images/fasad-rumah-dijual-cimahi.webp">
       <source src="/video/tour-rumah.mp4" type="video/mp4" />
     </video>
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {gallery.map(([src,title,desc]) => (
         <figure class="group cursor-zoom-in overflow-hidden rounded-3xl ring-1 ring-stone-200" data-lightbox={`/images/${src}`} data-caption={`${title} — ${desc}`}>
-          <img src={`/images/${src}`} alt={`${title} rumah dijual Alam Asri Residence Cimahi Utara`} width="1280" height="960" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+          <img src={`/images/${src}`} alt={`${title} rumah dijual Alam Asri Residence Cimahi Utara`} width="1280" height="960" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
           <figcaption class="p-4"><b>{title}</b><span class="block text-sm text-stone-500">{desc}</span></figcaption>
         </figure>
       ))}
@@ -158,7 +158,7 @@ const specs = [
       <p class="font-black tracking-widest text-emerald-700">SPESIFIKASI LENGKAP</p>
       <h2 class="mt-2 text-3xl font-black tracking-tight sm:text-4xl">Semua data, tanpa ditutup-tutupi.</h2>
       <p class="mt-4 text-base leading-relaxed text-stone-600 md:text-lg">Cocok untuk pasangan muda, keluarga kecil, atau profesional yang butuh ruang kerja di rumah, dengan tanah yang masih menyisakan taman sungguhan.</p>
-      <img src="/images/taman-belakang-private.jpg" alt="Taman belakang private rumah LT 163 di Cimahi Utara" width="1280" height="960" loading="lazy" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover" />
+      <img src="/images/taman-belakang-private.webp" alt="Taman belakang private rumah LT 163 di Cimahi Utara" width="1280" height="960" loading="lazy" decoding="async" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover" />
     </div>
     <dl class="overflow-hidden self-start rounded-3xl bg-white ring-1 ring-stone-200">
       {specs.map(([k,v]) => (
