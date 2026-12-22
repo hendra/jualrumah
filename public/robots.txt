@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rumahdijualbandung.id/sitemap-index.xml

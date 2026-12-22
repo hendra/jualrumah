@@ -1,0 +1,35 @@
+---
+import '../styles/global.css';
+import { property } from '../data/property';
+const { title=property.title, description=property.description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL('/images/fasad-rumah-dijual-cimahi.jpg', Astro.site);
+const schema = {
+ "@context":"https://schema.org","@graph":[
+  {"@type":"RealEstateListing","name":title,"description":description,"url":canonical.href,
+   "image":[ogImage.href],"datePosted":new Date().toISOString().slice(0,10),
+   "offers":{"@type":"Offer","price":property.priceIDR,"priceCurrency":"IDR","availability":"https://schema.org/InStock"},
+   "about":{"@type":"SingleFamilyResidence","numberOfBedrooms":property.beds,"numberOfBathroomsTotal":property.baths,
+     "floorSize":{"@type":"QuantitativeValue","value":property.buildingArea,"unitCode":"MTK"},
+     "address":{"@type":"PostalAddress","addressLocality":property.city,"addressRegion":property.region,"postalCode":property.postalCode,"addressCountry":"ID"},
+     "geo":{"@type":"GeoCoordinates","latitude":property.lat,"longitude":property.lng}}},
+  {"@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Apakah rumah di Bandung ini siap huni?","acceptedAnswer":{"@type":"Answer","text":"Ya, rumah terawat dan siap huni dengan ruang tamu, ruang keluarga, kamar utama, kamar mandi shower rain dan water heater, carport berkanopi, serta taman belakang private."}},
+    {"@type":"Question","name":"Bagaimana cara survei rumah ini?","acceptedAnswer":{"@type":"Answer","text":"Klik tombol WhatsApp untuk info harga, alamat lengkap, legalitas, dan jadwal survei langsung dengan pemilik."}},
+    {"@type":"Question","name":"Apakah bisa KPR?","acceptedAnswer":{"@type":"Answer","text":"Pembelian dapat dibantu proses KPR bank sesuai persetujuan bank dan kelengkapan dokumen pembeli. Gunakan kalkulator KPR di halaman ini untuk estimasi cicilan."}}
+  ]}
+ ]};
+---
+<!doctype html><html lang="id"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{title}</title><meta name="description" content={description}/>
+<link rel="canonical" href={canonical}/><meta name="robots" content="index,follow,max-image-preview:large"/>
+<meta property="og:type" content="website"/><meta property="og:locale" content="id_ID"/>
+<meta property="og:title" content={title}/><meta property="og:description" content={description}/>
+<meta property="og:url" content={canonical}/><meta property="og:image" content={ogImage}/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="geo.region" content="ID-JB"/><meta name="geo.placename" content="Bandung"/>
+<meta name="geo.position" content={`${property.lat};${property.lng}`}/><meta name="ICBM" content={`${property.lat}, ${property.lng}`}/>
+<link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.jpg" fetchpriority="high"/>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</head><body class="bg-stone-50 text-stone-900 antialiased"><slot/></body></html>

@@ -1,0 +1,287 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { property, waLink } from '../data/property';
+const gallery = [
+  ["fasad-rumah-dijual-cimahi.jpg","Fasad & Carport","Carport berkanopi luas, hadap timur, matahari pagi masuk"],
+  ["ruang-tamu-rumah-cimahi.jpg","Ruang Tamu","Terang, ber-AC, siap terima tamu"],
+  ["ruang-tamu-panel-kayu.jpg","Ruang Tamu Panel Kayu","Panel kayu vertikal memberi kesan hangat"],
+  ["ruang-keluarga-workspace.jpg","Ruang Keluarga & WFH","Area kerja dua monitor menyatu ruang keluarga"],
+  ["ruang-keluarga-dapur.jpg","Ruang Keluarga & Dapur","Alur masak, makan, dan berkumpul tanpa sekat pengap"],
+  ["kamar-utama.jpg","Kamar Utama","Panel TV kayu dan meja rias, furnished sebagian"],
+  ["taman-belakang-private.jpg","Taman Belakang Private","Bonus LT 163: ruang hijau untuk kopi pagi dan BBQ"],
+  ["wastafel-kamar-mandi.jpg","Area Wastafel","Kabinet dan cermin besar, rapi seperti hotel"],
+  ["shower-rain-water-heater.jpg","Kamar Mandi","Shower rain dan water heater listrik"],
+];
+const specs = [
+  ["Harga","Rp1.600.000.000 (nego)"],["Sertifikat","SHM"],
+  ["Luas Tanah","163 m²"],["Luas Bangunan","130 m²"],
+  ["Kamar Tidur","2"],["Kamar Mandi","1"],
+  ["Hadap","Timur"],["Listrik","4400 watt"],
+  ["Air","Artesis"],["Tahun Bangun","2015"],
+  ["Renovasi","2026"],["Furnished","Sebagian"],
+  ["Alamat","Alam Asri Residence, Jl. Ciawitali, Citeureup, Cimahi Utara, Kota Cimahi 40512"],
+];
+const faqs = [
+  ["Berapa harga rumah di Alam Asri Residence Cimahi Utara ini?","Rp1,6 miliar nego untuk LT 163 m² dan LB 130 m², 2 kamar tidur, 1 kamar mandi, SHM, hadap timur, renovasi 2026, furnished sebagian. Harga per m² tanah sekitar Rp9,8 juta."],
+  ["Di mana lokasi persisnya?","Alam Asri Residence, Jl. Ciawitali, Citeureup, Kecamatan Cimahi Utara, Kota Cimahi 40512. Sekitar 500 m dari Pemkot Cimahi dan sekitar 1,1 km dari RSUD Cibabat. Nomor rumah dibagikan via WhatsApp ke calon pembeli serius."],
+  ["Apakah rumah ini siap huni?","Ya. Bangunan 2015 yang direnovasi 2026, furnished sebagian, listrik 4400 watt, air artesis, AC terpasang, kamar mandi shower rain dan water heater. Tinggal bawa koper."],
+  ["Apakah bisa KPR?","Bisa dibantu proses KPR bank. Estimasi DP 20% sebesar Rp320 juta, tenor 20 tahun, bunga 6,5%, cicilan sekitar Rp9,54 juta per bulan. Angka final sesuai persetujuan dan penilaian bank. Coba kalkulator KPR di halaman ini."],
+  ["Kenapa harganya menarik dibanding rumah lain di komplek ini?","Listing pembanding di komplek yang sama LT 151 m² dan LB 72 m² ditawarkan Rp1,45 miliar. Rumah ini LB 130 m², hampir dua kali lipat bangunannya, selisih hanya Rp150 juta, plus taman belakang private dari LT 163 m²."],
+  ["Bagaimana cara survei?","Klik tombol WhatsApp, pesan sudah terisi otomatis. Pemilik langsung yang membalas untuk atur jadwal survei, info legalitas SHM, dan negosiasi."],
+];
+---
+<Layout>
+<header class="fixed inset-x-0 top-0 z-50 border-b border-stone-200/60 bg-white/90 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a href="#" class="text-lg font-black tracking-tight">JualRumah<span class="text-emerald-700">Cimahi</span></a>
+    <div class="hidden gap-6 text-sm font-semibold text-stone-600 md:flex">
+      <a href="#galeri" class="hover:text-emerald-700">Galeri</a>
+      <a href="#spesifikasi" class="hover:text-emerald-700">Spesifikasi</a>
+      <a href="#lokasi" class="hover:text-emerald-700">Lokasi</a>
+      <a href="#kpr" class="hover:text-emerald-700">Kalkulator KPR</a>
+      <a href="#faq" class="hover:text-emerald-700">FAQ</a>
+    </div>
+    <a href={waLink()} target="_blank" rel="noopener" class="rounded-full bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-emerald-700/25 hover:bg-emerald-800">Chat WhatsApp</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="relative grid min-h-[100svh] items-end overflow-hidden">
+  <img src="/images/fasad-rumah-dijual-cimahi.jpg" alt="Jual rumah Cimahi Utara Alam Asri Residence LT 163 SHM fasad carport luas" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" />
+  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10"></div>
+  <div class="relative mx-auto w-full max-w-6xl px-5 pb-28 pt-36 text-white md:pb-16">
+    <div class="flex flex-wrap gap-2 text-xs font-black tracking-widest">
+      <span class="rounded-full bg-emerald-600 px-3 py-1.5">DIJUAL LANGSUNG PEMILIK</span>
+      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">SHM</span>
+      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">RENOVASI 2026</span>
+      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">ALAM ASRI RESIDENCE, CIMAHI UTARA</span>
+    </div>
+    <h1 class="mt-5 max-w-3xl text-5xl font-black leading-[0.95] tracking-tight md:text-7xl">LT 163 di Cimahi Utara, Renovasi 2026. Rp1,6 M Nego.</h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">Tanah lega 163 m² dengan bangunan 130 m², hadap timur, furnished sebagian, dan taman belakang private. Sekitar 500 m dari Pemkot Cimahi. Tinggal bawa koper.</p>
+    <div class="mt-8 grid max-w-3xl gap-4 md:grid-cols-[1fr_auto] md:items-center">
+      <div class="rounded-3xl bg-white/10 p-5 backdrop-blur-md ring-1 ring-white/25">
+        <p class="text-sm font-semibold text-white/75">Harga penawaran</p>
+        <p class="text-3xl font-black md:text-4xl">Rp1,6 Miliar <span class="text-lg font-bold text-emerald-300">Nego</span></p>
+        <p class="mt-1 text-sm text-white/80">Estimasi cicilan KPR ± Rp9,54 jt/bln • DP 20% • 20 tahun</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-sm font-bold">
+          <span class="rounded-full bg-white px-3 py-1 text-stone-900">LT 163 m²</span>
+          <span class="rounded-full bg-white px-3 py-1 text-stone-900">LB 130 m²</span>
+          <span class="rounded-full bg-white px-3 py-1 text-stone-900">2 KT</span>
+          <span class="rounded-full bg-white px-3 py-1 text-stone-900">1 KM</span>
+          <span class="rounded-full bg-white px-3 py-1 text-stone-900">Hadap Timur</span>
+        </div>
+      </div>
+      <div class="flex flex-col gap-3">
+        <a href={waLink()} target="_blank" rel="noopener" class="rounded-full bg-emerald-600 px-7 py-4 text-center font-black shadow-2xl shadow-emerald-900/40 hover:bg-emerald-500">Chat Pemilik &amp; Jadwal Survei →</a>
+        <a href="#galeri" class="rounded-full bg-white px-7 py-4 text-center font-black text-stone-900 hover:bg-stone-100">Lihat Foto &amp; Video</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="bg-emerald-950 text-white">
+  <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-8 text-center md:grid-cols-4">
+    <div><p class="text-2xl font-black">±500 m</p><p class="text-sm text-white/70">dari Pemkot Cimahi</p></div>
+    <div><p class="text-2xl font-black">SHM</p><p class="text-sm text-white/70">legalitas aman</p></div>
+    <div><p class="text-2xl font-black">4400 W</p><p class="text-sm text-white/70">listrik lega, air artesis</p></div>
+    <div><p class="text-2xl font-black">Rp9,8 jt</p><p class="text-sm text-white/70">per m² tanah</p></div>
+  </div>
+</section>
+
+<!-- VALUE COMPARISON -->
+<section class="mx-auto max-w-6xl px-5 py-20">
+  <p class="font-black tracking-widest text-emerald-700">PERBANDINGAN NILAI</p>
+  <h2 class="mt-2 max-w-3xl text-4xl font-black tracking-tight md:text-5xl">Bangunan hampir 2x lipat, selisih hanya Rp150 juta.</h2>
+  <p class="mt-4 max-w-3xl text-lg text-stone-600">Listing pembanding di komplek Alam Asri Residence yang sama: LT 151 m², LB 72 m², ditawarkan Rp1,45 miliar. Bandingkan dengan rumah ini.</p>
+  <div class="mt-10 overflow-hidden rounded-3xl ring-1 ring-stone-200">
+    <table class="w-full text-left text-sm md:text-base">
+      <thead><tr class="bg-stone-100"><th class="p-4"></th><th class="p-4 font-black text-emerald-800">Rumah Ini</th><th class="p-4 font-bold text-stone-500">Pembanding di Komplek Sama</th></tr></thead>
+      <tbody class="[&_td]:border-t [&_td]:border-stone-200 [&_td]:p-4">
+        <tr><td class="font-bold">Harga</td><td class="font-black">Rp1,6 M nego</td><td>Rp1,45 M</td></tr>
+        <tr><td class="font-bold">Luas Tanah</td><td class="font-black">163 m²</td><td>151 m²</td></tr>
+        <tr><td class="font-bold">Luas Bangunan</td><td class="font-black text-emerald-700">130 m²</td><td>72 m²</td></tr>
+        <tr><td class="font-bold">Kamar</td><td>2 KT / 1 KM</td><td>2 KT / 1 KM</td></tr>
+        <tr><td class="font-bold">Bonus</td><td class="font-black">Renovasi 2026, furnished sebagian, taman belakang private</td><td>-</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- GALERI + VIDEO -->
+<section id="galeri" class="bg-white">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <p class="font-black tracking-widest text-emerald-700">GALERI &amp; VIDEO TOUR</p>
+    <h2 class="mt-2 text-4xl font-black tracking-tight md:text-5xl">Lihat sendiri, ini bukan rumah kosong yang dingin.</h2>
+    <p class="mt-4 max-w-3xl text-lg text-stone-600">Setiap ruang sudah tertata: panel kayu hangat, pencahayaan alami, AC, dan sirkulasi yang membuat rumah terasa lega sejak pintu dibuka. Klik foto untuk memperbesar.</p>
+    <video class="mt-10 aspect-video w-full rounded-3xl bg-stone-900 object-cover shadow-2xl" controls preload="metadata" poster="/images/fasad-rumah-dijual-cimahi.jpg">
+      <source src="/video/tour-rumah.mp4" type="video/mp4" />
+    </video>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {gallery.map(([src,title,desc]) => (
+        <figure class="group cursor-zoom-in overflow-hidden rounded-3xl ring-1 ring-stone-200" data-lightbox={`/images/${src}`} data-caption={`${title} — ${desc}`}>
+          <img src={`/images/${src}`} alt={`${title} rumah dijual Alam Asri Residence Cimahi Utara`} loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+          <figcaption class="p-4"><b>{title}</b><span class="block text-sm text-stone-500">{desc}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="bg-emerald-950 text-white">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 class="max-w-3xl text-4xl font-black tracking-tight md:text-5xl">Kenapa rumah ini layak dilirik pembeli Cimahi &amp; Bandung?</h2>
+    <div class="mt-10 grid gap-4 md:grid-cols-3">
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Taman belakang private</h3><p class="mt-2 leading-relaxed text-white/75">Hasil LT 163 m²: ruang hijau untuk kopi pagi, anak bermain, bonsai, dan BBQ keluarga. Jarang ada di rumah komplek harga segini.</p></article>
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Work from home ready</h3><p class="mt-2 leading-relaxed text-white/75">Area kerja dua monitor menyatu ruang keluarga yang luas dan terang. LB 130 m² terasa lega untuk 2 kamar.</p></article>
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Renovasi 2026, detail terawat</h3><p class="mt-2 leading-relaxed text-white/75">Shower rain, water heater, wastafel kabinet, panel dinding kayu, AC. Bukan rumah yang perlu keluar biaya renovasi lagi.</p></article>
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Hadap timur</h3><p class="mt-2 leading-relaxed text-white/75">Matahari pagi masuk, rumah lebih sehat dan tidak panas menyengat di sore hari.</p></article>
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Listrik 4400 W, air artesis</h3><p class="mt-2 leading-relaxed text-white/75">AC di beberapa ruang, water heater, dan peralatan dapur jalan bersamaan tanpa takut jeglek.</p></article>
+      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">SHM, langsung pemilik</h3><p class="mt-2 leading-relaxed text-white/75">Negosiasi dan cek legalitas langsung ke pemilik, tanpa perantara berlapis.</p></article>
+    </div>
+    <a href={waLink("Halo, saya mau survei rumah Alam Asri Residence Cimahi Utara minggu ini. Slot kosong kapan?")} target="_blank" rel="noopener" class="mt-10 inline-block rounded-full bg-white px-7 py-4 font-black text-emerald-950 hover:bg-emerald-50">Amankan Slot Survei Minggu Ini</a>
+  </div>
+</section>
+
+<!-- SPESIFIKASI -->
+<section id="spesifikasi" class="mx-auto max-w-6xl px-5 py-20">
+  <div class="grid gap-10 md:grid-cols-[1fr_1.2fr]">
+    <div>
+      <p class="font-black tracking-widest text-emerald-700">SPESIFIKASI LENGKAP</p>
+      <h2 class="mt-2 text-4xl font-black tracking-tight">Semua data, tanpa ditutup-tutupi.</h2>
+      <p class="mt-4 text-lg leading-relaxed text-stone-600">Cocok untuk pasangan muda, keluarga kecil, atau profesional yang butuh ruang kerja di rumah, dengan tanah yang masih menyisakan taman sungguhan.</p>
+      <img src="/images/taman-belakang-private.jpg" alt="Taman belakang private rumah LT 163 di Cimahi Utara" loading="lazy" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover" />
+    </div>
+    <dl class="overflow-hidden self-start rounded-3xl bg-white ring-1 ring-stone-200">
+      {specs.map(([k,v]) => (
+        <div class="grid grid-cols-[150px_1fr] gap-4 border-b border-stone-100 p-4 last:border-0">
+          <dt class="font-bold text-stone-500">{k}</dt><dd class="font-semibold">{v}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi" class="bg-white">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <p class="font-black tracking-widest text-emerald-700">LOKASI</p>
+    <h2 class="mt-2 text-4xl font-black tracking-tight md:text-5xl">Citeureup, Cimahi Utara. Dekat ke mana-mana.</h2>
+    <div class="mt-10 grid gap-6 md:grid-cols-[1.4fr_1fr]">
+      <iframe title="Peta Alam Asri Residence Cimahi Utara" src="https://www.google.com/maps?q=-6.869065,107.550747&z=15&output=embed" loading="lazy" class="h-96 w-full rounded-3xl ring-1 ring-stone-200" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <ul class="space-y-4 text-lg">
+        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>±500 m</b><span class="block text-stone-600">Pemkot Cimahi</span></li>
+        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>±1,1 km</b><span class="block text-stone-600">RSUD Cibabat</span></li>
+        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>Cimahi Utara</b><span class="block text-stone-600">Kawasan hunian tenang, akses mudah ke Bandung</span></li>
+        <li><a class="font-black text-emerald-700 underline" href="https://www.google.com/maps/search/?api=1&query=Alam+Asri+Residence+Ciawitali+Cimahi" target="_blank" rel="noopener">Buka di Google Maps →</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KPR -->
+<section id="kpr" class="mx-auto max-w-6xl px-5 py-20">
+  <div class="rounded-[2rem] bg-stone-900 p-6 text-white md:p-12">
+    <p class="font-black tracking-widest text-emerald-400">KALKULATOR KPR</p>
+    <h2 class="mt-2 text-4xl font-black tracking-tight">Geser, lihat cicilannya.</h2>
+    <div class="mt-10 grid gap-10 md:grid-cols-2">
+      <div class="space-y-7">
+        <label class="block"><span class="flex justify-between font-bold">Harga rumah <output id="o-harga">Rp1,60 M</output></span>
+          <input id="i-harga" type="range" min="1200000000" max="1800000000" step="10000000" value="1600000000" class="mt-3 w-full accent-emerald-500" /></label>
+        <label class="block"><span class="flex justify-between font-bold">Uang muka (DP) <output id="o-dp">20%</output></span>
+          <input id="i-dp" type="range" min="10" max="60" step="5" value="20" class="mt-3 w-full accent-emerald-500" /></label>
+        <label class="block"><span class="flex justify-between font-bold">Bunga per tahun <output id="o-bunga">6,5%</output></span>
+          <input id="i-bunga" type="range" min="4" max="12" step="0.25" value="6.5" class="mt-3 w-full accent-emerald-500" /></label>
+        <label class="block"><span class="flex justify-between font-bold">Tenor <output id="o-tenor">20 tahun</output></span>
+          <input id="i-tenor" type="range" min="5" max="30" step="1" value="20" class="mt-3 w-full accent-emerald-500" /></label>
+      </div>
+      <div class="flex flex-col justify-center rounded-3xl bg-white/10 p-8 ring-1 ring-white/15">
+        <p class="font-semibold text-white/70">Estimasi cicilan per bulan</p>
+        <p id="o-cicilan" class="mt-2 text-5xl font-black tracking-tight">Rp9,54 jt</p>
+        <p id="o-detail" class="mt-4 leading-relaxed text-white/75">DP Rp320 jt, pinjaman Rp1,28 M.</p>
+        <a href={waLink("Halo, saya sudah coba kalkulator KPR rumah Alam Asri Residence. Boleh dibantu info proses KPR dan jadwal survei?")} target="_blank" rel="noopener" class="mt-8 rounded-full bg-emerald-600 px-7 py-4 text-center font-black hover:bg-emerald-500">Diskusi KPR via WhatsApp</a>
+        <p class="mt-4 text-xs leading-relaxed text-white/50">Estimasi anuitas, bukan penawaran bank. Persetujuan, bunga, dan appraisal mengikuti kebijakan bank.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="mx-auto max-w-4xl px-5 pb-24">
+  <p class="font-black tracking-widest text-emerald-700">PERTANYAAN PEMBELI</p>
+  <h2 class="mt-2 text-4xl font-black tracking-tight">Yang paling sering ditanyakan.</h2>
+  <div class="mt-8">
+    {faqs.map(([q,a]) => (
+      <details class="group border-b border-stone-200 py-5">
+        <summary class="cursor-pointer list-none text-lg font-bold marker:hidden">{q}<span class="float-right text-emerald-700 group-open:rotate-45">+</span></summary>
+        <p class="mt-3 leading-relaxed text-stone-600">{a}</p>
+      </details>
+    ))}
+  </div>
+  <div class="mt-14 rounded-[2rem] bg-emerald-700 p-8 text-center text-white md:p-12">
+    <h2 class="text-3xl font-black tracking-tight md:text-4xl">Rumah sebagus ini di LT 163 tidak lama di pasar.</h2>
+    <p class="mx-auto mt-3 max-w-xl text-white/85">Chat pemilik sekarang untuk jadwal survei minggu ini, cek SHM, dan nego harga terbaik.</p>
+    <a href={waLink()} target="_blank" rel="noopener" class="mt-7 inline-block rounded-full bg-white px-8 py-4 font-black text-emerald-900 hover:bg-emerald-50">WhatsApp 0819-3207-8901</a>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-stone-200 bg-white pb-28 pt-10 md:pb-10">
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 text-sm text-stone-500 md:flex-row md:justify-between">
+    <p><b class="text-stone-900">JualRumahCimahi</b> • Alam Asri Residence, Citeureup, Cimahi Utara 40512</p>
+    <p>jualrumahcimahi.nicholash3ndra.workers.dev • Dijual langsung pemilik</p>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-stone-200 bg-white/95 px-5 py-3 backdrop-blur md:hidden">
+  <div><p class="text-xs font-semibold text-stone-500">Rp1,6 M Nego • LT 163</p><p class="font-black leading-none">Cicilan ±Rp9,54 jt/bln</p></div>
+  <a href={waLink()} target="_blank" rel="noopener" class="rounded-full bg-emerald-700 px-6 py-3.5 font-black text-white shadow-lg shadow-emerald-700/30">WhatsApp</a>
+</div>
+<a href={waLink()} target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 hidden rounded-full bg-emerald-600 px-6 py-4 font-black text-white shadow-2xl hover:bg-emerald-500 md:block">WhatsApp Pemilik</a>
+
+<dialog id="lightbox" class="w-[min(96vw,1100px)] rounded-3xl bg-transparent p-0 backdrop:bg-black/85">
+  <img id="lightbox-img" src="" alt="Foto rumah diperbesar" class="max-h-[85vh] w-full rounded-3xl object-contain" />
+  <p id="lightbox-cap" class="mt-3 text-center font-semibold text-white"></p>
+  <form method="dialog"><button class="mx-auto mt-3 block rounded-full bg-white px-6 py-2.5 font-black">Tutup</button></form>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('lightbox');
+  const img = document.getElementById('lightbox-img');
+  const cap = document.getElementById('lightbox-cap');
+  document.querySelectorAll('[data-lightbox]').forEach((el) => {
+    el.addEventListener('click', () => {
+      img.src = el.getAttribute('data-lightbox');
+      cap.textContent = el.getAttribute('data-caption');
+      dialog.showModal();
+    });
+  });
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+
+  const rp = (n) => 'Rp' + Math.round(n).toLocaleString('id-ID');
+  const jt = (n) => 'Rp' + (n / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 2 }) + ' jt';
+  const ids = ['harga','dp','bunga','tenor'];
+  function hitung() {
+    const harga = +document.getElementById('i-harga').value;
+    const dpPersen = +document.getElementById('i-dp').value;
+    const bunga = +document.getElementById('i-bunga').value;
+    const tenor = +document.getElementById('i-tenor').value;
+    const dp = harga * dpPersen / 100;
+    const pokok = harga - dp;
+    const r = bunga / 100 / 12;
+    const n = tenor * 12;
+    const cicilan = r === 0 ? pokok / n : pokok * r / (1 - Math.pow(1 + r, -n));
+    document.getElementById('o-harga').textContent = 'Rp' + (harga / 1e9).toLocaleString('id-ID', { minimumFractionDigits: 2 }) + ' M';
+    document.getElementById('o-dp').textContent = dpPersen + '%';
+    document.getElementById('o-bunga').textContent = bunga.toLocaleString('id-ID') + '%';
+    document.getElementById('o-tenor').textContent = tenor + ' tahun';
+    document.getElementById('o-cicilan').textContent = jt(cicilan);
+    document.getElementById('o-detail').textContent = 'DP ' + rp(dp) + ', pinjaman ' + rp(pokok) + ', tenor ' + tenor + ' tahun.';
+  }
+  ids.forEach((id) => document.getElementById('i-' + id).addEventListener('input', hitung));
+  hitung();
+</script>
+</Layout>

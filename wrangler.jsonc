@@ -1,0 +1,7 @@
+{
+  // Deploy: npm run build && npx wrangler deploy
+  // Hasil: https://jualrumahcimahi.nicholash3ndra.workers.dev
+  "name": "jualrumahcimahi",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
