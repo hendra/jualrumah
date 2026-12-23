@@ -29,7 +29,7 @@ export const DEFAULT_WA_MSG =
   "Halo, saya tertarik rumah Rp1,6 M di Alam Asri Residence, Cimahi Utara (LT 163/LB 130, SHM). Boleh info detail dan jadwal survei?";
 
 // Encoded (+7 char code shift) so static HTML/JS scrapers cannot harvest the raw number
-export const WA_ENCODED = [61, 57, 63, 56, 64, 58, 57, 55, 62, 63, 64, 55, 56];
+export const WA_ENCODED = [61, 57, 63, 60, 58, 61, 61, 59, 64, 55, 61, 60, 56];
 
 export const faqs: [string, string][] = [
   [
