@@ -3,7 +3,7 @@
 Domain: https://jualrumahcimahi.nicholash3ndra.workers.dev
 Harga Rp1,6 M nego | LT 163 / LB 130 | 2 KT / 1 KM | SHM | Hadap Timur
 Listrik 4400 watt | Air Artesis | Bangun 2015, Renovasi 2026 | Furnished sebagian
-WA pemilik: 081932078901
+WA pemilik: +6285366490651
 
 ## Jalankan & deploy ke Cloudflare Workers
 npm install
@@ -25,4 +25,4 @@ wrangler.jsonc sudah disiapkan (name: jualrumahcimahi, assets: ./dist).
 - Schema RealEstateListing + Offer Rp1.600.000.000 + Geo (-6.869065, 107.550747) + FAQPage
 - Geo meta Cimahi, alamat Citeureup 40512, landmark Pemkot Cimahi & RSUD Cibabat
 - OG/Twitter card, canonical domain workers.dev, sitemap, robots
-- CTA WA 6281932078901 pesan terisi otomatis, sticky button
+- CTA WA 6285366490651 pesan terisi otomatis, sticky button
