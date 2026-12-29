@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import { property, faqs } from '../data/property';
 
-const { title = property.title, description = property.description } = Astro.props;
+const { title = property.title, description = property.description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL('/og-image.jpg', Astro.site);
 const heroImage = new URL('/images/fasad-rumah-dijual-cimahi.webp', Astro.site);
@@ -103,7 +103,7 @@ const schema = {
   <meta name="description" content={description} />
   <meta name="keywords" content="jual rumah cimahi, jual rumah bandung, jual rumah cimahi utara, rumah dijual cimahi bandung, alam asri residence cimahi, rumah dekat pasteur bandung, rumah shm cimahi bandung, rumah siap huni semi furnish bandung" />
   <link rel="canonical" href={canonical} />
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <meta name="robots" content={noindex ? "noindex,follow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
