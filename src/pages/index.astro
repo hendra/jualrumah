@@ -23,17 +23,17 @@ const specs = [
 ];
 ---
 <Layout>
-<header class="fixed inset-x-0 top-0 z-50 border-b border-stone-200/60 bg-white/90 backdrop-blur">
+<header class="fixed inset-x-0 top-0 z-50 border-b border-stone-200/70 bg-white/90 backdrop-blur-md">
   <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
-    <a href="#" class="text-lg font-black tracking-tight">JualRumah<span class="text-emerald-700">CimahiBandung</span></a>
+    <a href="#" class="text-lg font-black tracking-tight transition-opacity hover:opacity-85">Jual Rumah <span class="text-emerald-700">Cimahi Bandung</span></a>
     <div class="hidden gap-6 text-sm font-semibold text-stone-600 md:flex">
-      <a href="#galeri" class="hover:text-emerald-700">Galeri</a>
-      <a href="#spesifikasi" class="hover:text-emerald-700">Spesifikasi</a>
-      <a href="#lokasi" class="hover:text-emerald-700">Lokasi</a>
-      <a href="#kpr" class="hover:text-emerald-700">Kalkulator KPR</a>
-      <a href="#faq" class="hover:text-emerald-700">FAQ</a>
+      <a href="#galeri" class="transition-colors hover:text-emerald-700">Galeri</a>
+      <a href="#spesifikasi" class="transition-colors hover:text-emerald-700">Spesifikasi</a>
+      <a href="#lokasi" class="transition-colors hover:text-emerald-700">Lokasi</a>
+      <a href="#kpr" class="transition-colors hover:text-emerald-700">Kalkulator KPR</a>
+      <a href="#faq" class="transition-colors hover:text-emerald-700">FAQ</a>
     </div>
-    <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-emerald-700/25 hover:bg-emerald-800">Chat WhatsApp</button>
+    <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-emerald-700/25 transition hover:bg-emerald-800 active:scale-[0.98]">Chat WhatsApp</button>
   </nav>
 </header>
 
@@ -41,36 +41,36 @@ const specs = [
 <!-- HERO -->
 <section class="relative grid min-h-[100svh] items-end overflow-hidden">
   <img src="/images/fasad-rumah-dijual-cimahi.webp" alt="Jual rumah Alam Asri Residence Cimahi Utara Bandung LT 163 SHM fasad carport luas" width="1280" height="960" class="absolute inset-0 h-full w-full object-cover" fetchpriority="high" />
-  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/10"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/15"></div>
   <div class="relative mx-auto w-full max-w-6xl px-5 pb-14 pt-24 text-white md:pb-16 md:pt-36">
-    <div class="flex flex-wrap gap-2 text-xs font-black tracking-widest">
-      <span class="rounded-full bg-emerald-600 px-3 py-1.5">DIJUAL LANGSUNG PEMILIK</span>
-      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">SHM</span>
-      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">RENOVASI 2026</span>
-      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">ALAM ASRI RESIDENCE, CIMAHI UTARA</span>
-      <span class="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">AKSES MUDAH BANDUNG &amp; PASTEUR</span>
+    <div class="flex flex-wrap gap-2 text-[11px] font-bold tracking-wider sm:text-xs">
+      <span class="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-1.5 text-white shadow-md shadow-emerald-950/40 ring-1 ring-emerald-400/40"><span class="h-1.5 w-1.5 rounded-full bg-emerald-200"></span>DIJUAL LANGSUNG PEMILIK</span>
+      <span class="rounded-lg bg-stone-900/75 px-3 py-1.5 text-stone-100 ring-1 ring-white/20 backdrop-blur-md">SHM</span>
+      <span class="rounded-lg bg-stone-900/75 px-3 py-1.5 text-stone-100 ring-1 ring-white/20 backdrop-blur-md">RENOVASI 2026</span>
+      <span class="rounded-lg bg-stone-900/75 px-3 py-1.5 text-stone-100 ring-1 ring-white/20 backdrop-blur-md">ALAM ASRI RESIDENCE, CIMAHI UTARA</span>
+      <span class="rounded-lg bg-stone-900/75 px-3 py-1.5 text-stone-100 ring-1 ring-white/20 backdrop-blur-md">AKSES MUDAH BANDUNG &amp; PASTEUR</span>
     </div>
     <h1 class="mt-5 max-w-4xl text-3xl font-black leading-[1.08] tracking-tight sm:text-4xl md:text-6xl md:leading-[1.02]">Jual rumah siap huni semi furnish di Alam Asri Residence Cimahi Utara Bandung, Baru Renovasi. Rp1,6 M Nego.</h1>
     <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">Tanah lega 163 m² dengan bangunan 130 m², hadap timur, semi furnish, dan taman belakang private. Sekitar 500 m dari Pemkot Cimahi dengan akses cepat ke Tol Pasteur &amp; Baros, Setrasari, Sukajadi, serta jalur alternatif ke Bandung Utara dan Lembang. Tinggal bawa koper.</p>
     <div class="mt-8 grid max-w-3xl gap-4 md:grid-cols-[1fr_auto] md:items-center">
-      <div class="rounded-3xl bg-white/10 p-5 backdrop-blur-md ring-1 ring-white/25">
-        <p class="text-sm font-semibold text-white/75">Harga penawaran</p>
+      <div class="rounded-3xl bg-black/45 p-5 backdrop-blur-md ring-1 ring-white/25">
+        <p class="text-sm font-semibold text-white/85">Harga penawaran</p>
         <p class="text-3xl font-black md:text-4xl">Rp1,6 Miliar <span class="text-lg font-bold text-emerald-300">Nego</span></p>
-        <p class="mt-1 text-sm text-white/80">Estimasi cicilan KPR ± Rp9,54 jt/bln • DP 20% • 20 tahun</p>
+        <p class="mt-1 text-sm text-white/90">Estimasi cicilan KPR ± Rp9,54 jt/bln • DP 20% • 20 tahun</p>
         <div class="mt-4 flex flex-wrap gap-2 text-sm font-bold">
-          <span class="rounded-full bg-white px-3 py-1 text-stone-900">LT 163 m²</span>
-          <span class="rounded-full bg-white px-3 py-1 text-stone-900">LB 130 m²</span>
-          <span class="rounded-full bg-white px-3 py-1 text-stone-900">2 KT</span>
-          <span class="rounded-full bg-white px-3 py-1 text-stone-900">1 KM</span>
-          <span class="rounded-full bg-white px-3 py-1 text-stone-900">Hadap Timur</span>
+          <span class="rounded-lg bg-white/95 px-3 py-1 text-stone-900 shadow-sm">LT 163 m²</span>
+          <span class="rounded-lg bg-white/95 px-3 py-1 text-stone-900 shadow-sm">LB 130 m²</span>
+          <span class="rounded-lg bg-white/95 px-3 py-1 text-stone-900 shadow-sm">2 KT</span>
+          <span class="rounded-lg bg-white/95 px-3 py-1 text-stone-900 shadow-sm">1 KM</span>
+          <span class="rounded-lg bg-white/95 px-3 py-1 text-stone-900 shadow-sm">Hadap Timur</span>
         </div>
       </div>
       <div class="flex flex-col gap-3">
-        <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-600 px-7 py-4 text-center font-black shadow-2xl shadow-emerald-900/40 hover:bg-emerald-500">Chat Pemilik &amp; Jadwal Survei →</button>
-        <a href="#galeri" class="rounded-full bg-white px-7 py-4 text-center font-black text-stone-900 hover:bg-stone-100">Lihat Foto &amp; Video</a>
+        <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-700 px-7 py-4 text-center font-black shadow-2xl shadow-emerald-950/50 transition hover:bg-emerald-600 active:scale-[0.98]">Chat Pemilik &amp; Jadwal Survei →</button>
+        <a href="#galeri" class="rounded-full bg-white px-7 py-4 text-center font-black text-stone-900 shadow-lg transition hover:bg-stone-100 active:scale-[0.98]">Lihat Foto &amp; Video</a>
         <div class="grid grid-cols-2 gap-2">
-          <button type="button" data-share class="cursor-pointer rounded-full bg-white/15 px-4 py-2.5 text-center text-sm font-bold text-white backdrop-blur hover:bg-white/25">Bagikan</button>
-          <button type="button" data-copy-link class="cursor-pointer rounded-full bg-white/15 px-4 py-2.5 text-center text-sm font-bold text-white backdrop-blur hover:bg-white/25">Salin Link</button>
+          <button type="button" data-share class="cursor-pointer rounded-full bg-black/45 px-4 py-2.5 text-center text-sm font-bold text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-black/60 active:scale-[0.98]">Bagikan</button>
+          <button type="button" data-copy-link class="cursor-pointer rounded-full bg-black/45 px-4 py-2.5 text-center text-sm font-bold text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-black/60 active:scale-[0.98]">Salin Link</button>
         </div>
       </div>
     </div>
@@ -78,12 +78,12 @@ const specs = [
 </section>
 
 <!-- TRUST STRIP -->
-<section class="bg-emerald-950 text-white">
+<section class="border-y border-stone-800 bg-stone-900 text-white">
   <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-8 text-center md:grid-cols-4">
-    <div><p class="text-2xl font-black">±500 m</p><p class="text-sm text-white/70">dari Pemkot Cimahi</p></div>
-    <div><p class="text-2xl font-black">SHM</p><p class="text-sm text-white/70">legalitas aman</p></div>
-    <div><p class="text-2xl font-black">4400 W</p><p class="text-sm text-white/70">listrik lega, air artesis</p></div>
-    <div><p class="text-2xl font-black">Rp9,8 jt</p><p class="text-sm text-white/70">per m² tanah</p></div>
+    <div><p class="text-2xl font-black">±500 m</p><p class="text-sm text-stone-300">dari Pemkot Cimahi</p></div>
+    <div><p class="text-2xl font-black">SHM</p><p class="text-sm text-stone-300">legalitas aman</p></div>
+    <div><p class="text-2xl font-black">4400 W</p><p class="text-sm text-stone-300">listrik lega, air artesis</p></div>
+    <div><p class="text-2xl font-black">Rp9,8 jt</p><p class="text-sm text-stone-300">per m² tanah</p></div>
   </div>
 </section>
 
@@ -102,15 +102,15 @@ const specs = [
   <p class="font-black tracking-widest text-emerald-700">PERBANDINGAN NILAI</p>
   <h2 class="mt-2 max-w-3xl text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">Bangunan hampir 2x lipat, selisih hanya Rp150 juta.</h2>
   <p class="mt-4 max-w-3xl text-base text-stone-600 md:text-lg">Listing pembanding di komplek Alam Asri Residence yang sama: LT 151 m², LB 72 m², ditawarkan Rp1,45 miliar. Bandingkan dengan rumah ini, sekaligus bandingkan dengan harga rumah di Bandung Kota (Pasteur, Setrasari, Sukajadi) di kisaran Rp1,6 M yang umumnya bertanah lebih kecil.</p>
-  <div class="mt-8 overflow-x-auto rounded-3xl ring-1 ring-stone-200 md:mt-10">
-    <table class="w-full text-left text-sm md:text-base">
-      <thead><tr class="bg-stone-100"><th class="p-4"></th><th class="p-4 font-black text-emerald-800">Rumah Ini</th><th class="p-4 font-bold text-stone-500">Pembanding di Komplek Sama</th></tr></thead>
+  <div class="mt-8 overflow-x-auto rounded-3xl bg-white shadow-sm ring-1 ring-stone-200 md:mt-10">
+    <table class="w-full min-w-[540px] text-left text-sm md:text-base">
+      <thead><tr class="bg-stone-100"><th class="p-4"></th><th class="bg-emerald-50/80 p-4 font-black text-emerald-800">Rumah Ini</th><th class="p-4 font-bold text-stone-600">Pembanding di Komplek Sama</th></tr></thead>
       <tbody class="[&_td]:border-t [&_td]:border-stone-200 [&_td]:p-4">
-        <tr><td class="font-bold">Harga</td><td class="font-black">Rp1,6 M nego</td><td>Rp1,45 M</td></tr>
-        <tr><td class="font-bold">Luas Tanah</td><td class="font-black">163 m²</td><td>151 m²</td></tr>
-        <tr><td class="font-bold">Luas Bangunan</td><td class="font-black text-emerald-700">130 m²</td><td>72 m²</td></tr>
-        <tr><td class="font-bold">Kamar</td><td>2 KT / 1 KM</td><td>2 KT / 1 KM</td></tr>
-        <tr><td class="font-bold">Bonus</td><td class="font-black">Renovasi 2026, furnished sebagian, taman belakang private</td><td>-</td></tr>
+        <tr><td class="font-bold">Harga</td><td class="bg-emerald-50/40 font-black">Rp1,6 M nego</td><td class="text-stone-600">Rp1,45 M</td></tr>
+        <tr><td class="font-bold">Luas Tanah</td><td class="bg-emerald-50/40 font-black">163 m²</td><td class="text-stone-600">151 m²</td></tr>
+        <tr><td class="font-bold">Luas Bangunan</td><td class="bg-emerald-50/40 font-black text-emerald-700">130 m²</td><td class="text-stone-600">72 m²</td></tr>
+        <tr><td class="font-bold">Kamar</td><td class="bg-emerald-50/40">2 KT / 1 KM</td><td class="text-stone-600">2 KT / 1 KM</td></tr>
+        <tr><td class="font-bold">Bonus</td><td class="bg-emerald-50/40 font-black">Renovasi 2026, furnished sebagian, taman belakang private</td><td class="text-stone-600">-</td></tr>
       </tbody>
     </table>
   </div>
@@ -122,14 +122,14 @@ const specs = [
     <p class="font-black tracking-widest text-emerald-700">GALERI &amp; VIDEO TOUR</p>
     <h2 class="mt-2 text-4xl font-black tracking-tight md:text-5xl">Lihat sendiri, ini bukan rumah kosong yang dingin.</h2>
     <p class="mt-4 max-w-3xl text-lg text-stone-600">Setiap ruang sudah tertata: panel kayu hangat, pencahayaan alami, AC, dan sirkulasi yang membuat rumah terasa lega sejak pintu dibuka. Klik foto untuk memperbesar.</p>
-    <video class="mt-10 aspect-video w-full rounded-3xl bg-stone-900 object-cover shadow-2xl" controls preload="metadata" poster="/images/fasad-rumah-dijual-cimahi.webp">
+    <video class="mt-10 aspect-video w-full rounded-3xl bg-stone-900 object-cover shadow-2xl ring-1 ring-stone-200" controls preload="metadata" poster="/images/fasad-rumah-dijual-cimahi.webp">
       <source src="/video/tour-rumah.mp4" type="video/mp4" />
     </video>
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {gallery.map(([src,title,desc]) => (
-        <figure class="group cursor-zoom-in overflow-hidden rounded-3xl ring-1 ring-stone-200" data-lightbox={`/images/${src}`} data-caption={`${title} - ${desc}`}>
+        <figure role="button" tabindex="0" class="group cursor-zoom-in select-none overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-stone-200 transition duration-300 hover:-translate-y-0.5 hover:shadow-md" data-lightbox={`/images/${src}`} data-caption={`${title} - ${desc}`}>
           <img src={`/images/${src}`} alt={`${title} rumah dijual Alam Asri Residence Cimahi Utara Bandung`} width="1280" height="960" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
-          <figcaption class="p-4"><b>{title}</b><span class="block text-sm text-stone-500">{desc}</span></figcaption>
+          <figcaption class="p-4"><b>{title}</b><span class="block text-sm text-stone-600">{desc}</span></figcaption>
         </figure>
       ))}
     </div>
@@ -137,18 +137,18 @@ const specs = [
 </section>
 
 <!-- KEUNGGULAN -->
-<section class="bg-emerald-950 text-white">
+<section class="border-y border-stone-800 bg-stone-900 text-white">
   <div class="mx-auto max-w-6xl px-5 py-14 md:py-20">
     <h2 class="max-w-3xl text-4xl font-black tracking-tight md:text-5xl">Kenapa rumah ini layak dilirik pembeli Cimahi &amp; Bandung?</h2>
     <div class="mt-10 grid gap-4 md:grid-cols-3">
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Taman belakang private</h3><p class="mt-2 leading-relaxed text-white/75">Hasil LT 163 m²: ruang hijau untuk kopi pagi, anak bermain, bonsai, dan BBQ keluarga. Jarang ada di rumah komplek harga segini.</p></article>
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Work from home ready</h3><p class="mt-2 leading-relaxed text-white/75">Area kerja dua monitor menyatu ruang keluarga yang luas dan terang. LB 130 m² terasa lega untuk 2 kamar.</p></article>
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Renovasi 2026, detail terawat</h3><p class="mt-2 leading-relaxed text-white/75">Shower rain, water heater, wastafel kabinet, panel dinding kayu, AC. Bukan rumah yang perlu keluar biaya renovasi lagi.</p></article>
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Hadap timur</h3><p class="mt-2 leading-relaxed text-white/75">Matahari pagi masuk, rumah lebih sehat dan tidak panas menyengat di sore hari.</p></article>
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">Listrik 4400 W, air artesis</h3><p class="mt-2 leading-relaxed text-white/75">AC di beberapa ruang, water heater, dan peralatan dapur jalan bersamaan tanpa takut jeglek.</p></article>
-      <article class="rounded-3xl bg-white/10 p-6 ring-1 ring-white/10"><h3 class="text-xl font-black">SHM, langsung pemilik</h3><p class="mt-2 leading-relaxed text-white/75">Negosiasi dan cek legalitas langsung ke pemilik, tanpa perantara berlapis.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">Taman belakang private</h3><p class="mt-2 leading-relaxed text-stone-200">Hasil LT 163 m²: ruang hijau untuk kopi pagi, anak bermain, bonsai, dan BBQ keluarga. Jarang ada di rumah komplek harga segini.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">Work from home ready</h3><p class="mt-2 leading-relaxed text-stone-200">Area kerja dua monitor menyatu ruang keluarga yang luas dan terang. LB 130 m² terasa lega untuk 2 kamar.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">Renovasi 2026, detail terawat</h3><p class="mt-2 leading-relaxed text-stone-200">Shower rain, water heater, wastafel kabinet, panel dinding kayu, AC. Bukan rumah yang perlu keluar biaya renovasi lagi.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">Hadap timur</h3><p class="mt-2 leading-relaxed text-stone-200">Matahari pagi masuk, rumah lebih sehat dan tidak panas menyengat di sore hari.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">Listrik 4400 W, air artesis</h3><p class="mt-2 leading-relaxed text-stone-200">AC di beberapa ruang, water heater, dan peralatan dapur jalan bersamaan tanpa takut jeglek.</p></article>
+      <article class="rounded-3xl bg-stone-800/80 p-6 ring-1 ring-white/10 transition hover:bg-stone-800"><h3 class="text-xl font-black">SHM, langsung pemilik</h3><p class="mt-2 leading-relaxed text-stone-200">Negosiasi dan cek legalitas langsung ke pemilik, tanpa perantara berlapis.</p></article>
     </div>
-    <button type="button" data-wa="Halo, saya mau survei rumah Alam Asri Residence Cimahi Utara Bandung minggu ini. Slot kosong kapan?" class="mt-10 inline-block cursor-pointer rounded-full bg-white px-7 py-4 font-black text-emerald-950 hover:bg-emerald-50">Amankan Slot Survei Minggu Ini</button>
+    <button type="button" data-wa="Halo, saya mau survei rumah Alam Asri Residence Cimahi Utara Bandung minggu ini. Slot kosong kapan?" class="mt-10 inline-block cursor-pointer rounded-full bg-white px-7 py-4 font-black text-stone-900 shadow-lg transition hover:bg-stone-100 active:scale-[0.98]">Amankan Slot Survei Minggu Ini</button>
   </div>
 </section>
 
@@ -161,10 +161,10 @@ const specs = [
       <p class="mt-4 text-base leading-relaxed text-stone-600 md:text-lg">Cocok untuk pasangan muda, keluarga kecil, atau profesional yang butuh ruang kerja di rumah, dengan tanah yang masih menyisakan taman sungguhan.</p>
       <img src="/images/taman-belakang-private.webp" alt="Taman belakang private rumah LT 163 di Alam Asri Residence Cimahi Utara Bandung" width="1280" height="960" loading="lazy" decoding="async" class="mt-8 aspect-[4/3] w-full rounded-3xl object-cover" />
     </div>
-    <dl class="overflow-hidden self-start rounded-3xl bg-white ring-1 ring-stone-200">
+    <dl class="overflow-hidden self-start rounded-3xl bg-white shadow-sm ring-1 ring-stone-200">
       {specs.map(([k,v]) => (
-        <div class="grid grid-cols-[115px_1fr] gap-3 border-b border-stone-100 p-3.5 text-sm last:border-0 sm:grid-cols-[150px_1fr] sm:gap-4 sm:p-4 sm:text-base">
-          <dt class="font-bold text-stone-500">{k}</dt><dd class="font-semibold">{v}</dd>
+        <div class="grid grid-cols-[115px_1fr] gap-3 border-b border-stone-100 p-3.5 text-sm transition-colors last:border-0 hover:bg-stone-50/80 sm:grid-cols-[150px_1fr] sm:gap-4 sm:p-4 sm:text-base">
+          <dt class="font-bold text-stone-600">{k}</dt><dd class="font-semibold text-stone-900">{v}</dd>
         </div>
       ))}
     </dl>
@@ -177,12 +177,12 @@ const specs = [
     <p class="font-black tracking-widest text-emerald-700">LOKASI</p>
     <h2 class="mt-2 text-4xl font-black tracking-tight md:text-5xl">Citeureup, Cimahi Utara. Dekat ke Bandung &amp; Tol Pasteur.</h2>
     <div class="mt-10 grid gap-6 md:grid-cols-[1.4fr_1fr]">
-      <iframe title="Peta Alam Asri Residence Cimahi Utara Bandung" src="https://www.google.com/maps?q=-6.869065,107.550747&z=15&output=embed" loading="lazy" class="h-96 w-full rounded-3xl ring-1 ring-stone-200" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Peta Alam Asri Residence Cimahi Utara Bandung" src="https://www.google.com/maps?q=-6.869065,107.550747&z=15&output=embed" loading="lazy" class="h-96 w-full rounded-3xl shadow-sm ring-1 ring-stone-200" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <ul class="space-y-4 text-lg">
-        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>±500 m</b><span class="block text-stone-600">Pemkot Cimahi</span></li>
-        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>±1,1 km</b><span class="block text-stone-600">RSUD Cibabat</span></li>
-        <li class="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200"><b>Akses Cepat Bandung</b><span class="block text-stone-600">Terhubung ke Tol Pasteur &amp; Baros, kawasan Setrasari, Sukajadi, serta jalur alternatif Bandung Utara dan Lembang</span></li>
-        <li><a class="font-black text-emerald-700 underline" href="https://www.google.com/maps/search/?api=1&query=Alam+Asri+Residence+Ciawitali+Cimahi" target="_blank" rel="noopener">Buka di Google Maps →</a></li>
+        <li class="rounded-2xl bg-stone-50 p-5 shadow-sm ring-1 ring-stone-200 transition hover:bg-stone-100/70"><b>±500 m</b><span class="block text-stone-600">Pemkot Cimahi</span></li>
+        <li class="rounded-2xl bg-stone-50 p-5 shadow-sm ring-1 ring-stone-200 transition hover:bg-stone-100/70"><b>±1,1 km</b><span class="block text-stone-600">RSUD Cibabat</span></li>
+        <li class="rounded-2xl bg-stone-50 p-5 shadow-sm ring-1 ring-stone-200 transition hover:bg-stone-100/70"><b>Akses Cepat Bandung</b><span class="block text-stone-600">Terhubung ke Tol Pasteur &amp; Baros, kawasan Setrasari, Sukajadi, serta jalur alternatif Bandung Utara dan Lembang</span></li>
+        <li><a class="inline-flex items-center font-black text-emerald-700 underline decoration-2 underline-offset-4 transition hover:text-emerald-800" href="https://www.google.com/maps/search/?api=1&query=Alam+Asri+Residence+Ciawitali+Cimahi" target="_blank" rel="noopener">Buka di Google Maps →</a></li>
       </ul>
     </div>
   </div>
@@ -190,26 +190,26 @@ const specs = [
 
 <!-- KPR -->
 <section id="kpr" class="scroll-mt-20 mx-auto max-w-6xl px-5 py-14 md:py-20">
-  <div class="rounded-[2rem] bg-stone-900 p-6 text-white md:p-12">
+  <div class="rounded-[2rem] bg-stone-900 p-6 text-white shadow-xl md:p-12">
     <p class="font-black tracking-widest text-emerald-400">KALKULATOR KPR</p>
     <h2 class="mt-2 text-4xl font-black tracking-tight">Geser, lihat cicilannya.</h2>
     <div class="mt-10 grid gap-10 md:grid-cols-2">
       <div class="space-y-7">
-        <label class="block"><span class="flex justify-between font-bold">Harga rumah <output id="o-harga">Rp1,60 M</output></span>
+        <label class="block"><span class="flex justify-between font-bold">Harga rumah <output id="o-harga" class="tabular-nums text-emerald-300">Rp1,60 M</output></span>
           <input id="i-harga" type="range" min="1200000000" max="1800000000" step="10000000" value="1600000000" class="mt-3 w-full accent-emerald-500" /></label>
-        <label class="block"><span class="flex justify-between font-bold">Uang muka (DP) <output id="o-dp">20%</output></span>
+        <label class="block"><span class="flex justify-between font-bold">Uang muka (DP) <output id="o-dp" class="tabular-nums text-emerald-300">20%</output></span>
           <input id="i-dp" type="range" min="10" max="60" step="5" value="20" class="mt-3 w-full accent-emerald-500" /></label>
-        <label class="block"><span class="flex justify-between font-bold">Bunga per tahun <output id="o-bunga">6,5%</output></span>
+        <label class="block"><span class="flex justify-between font-bold">Bunga per tahun <output id="o-bunga" class="tabular-nums text-emerald-300">6,5%</output></span>
           <input id="i-bunga" type="range" min="4" max="12" step="0.25" value="6.5" class="mt-3 w-full accent-emerald-500" /></label>
-        <label class="block"><span class="flex justify-between font-bold">Tenor <output id="o-tenor">20 tahun</output></span>
+        <label class="block"><span class="flex justify-between font-bold">Tenor <output id="o-tenor" class="tabular-nums text-emerald-300">20 tahun</output></span>
           <input id="i-tenor" type="range" min="5" max="30" step="1" value="20" class="mt-3 w-full accent-emerald-500" /></label>
       </div>
-      <div class="flex flex-col justify-center rounded-3xl bg-white/10 p-8 ring-1 ring-white/15">
-        <p class="font-semibold text-white/70">Estimasi cicilan per bulan</p>
-        <p id="o-cicilan" class="mt-2 text-5xl font-black tracking-tight">Rp9,54 jt</p>
-        <p id="o-detail" class="mt-4 leading-relaxed text-white/75">DP Rp320 jt, pinjaman Rp1,28 M.</p>
-        <button type="button" data-wa="Halo, saya sudah coba kalkulator KPR rumah Alam Asri Residence. Boleh dibantu info proses KPR dan jadwal survei?" class="mt-8 cursor-pointer rounded-full bg-emerald-600 px-7 py-4 text-center font-black hover:bg-emerald-500">Diskusi KPR via WhatsApp</button>
-        <p class="mt-4 text-xs leading-relaxed text-white/50">Estimasi anuitas, bukan penawaran bank. Persetujuan, bunga, dan appraisal mengikuti kebijakan bank.</p>
+      <div class="flex flex-col justify-center rounded-3xl bg-stone-800/80 p-8 ring-1 ring-white/15">
+        <p class="font-semibold text-stone-200">Estimasi cicilan per bulan</p>
+        <p id="o-cicilan" class="mt-2 text-5xl font-black tracking-tight tabular-nums">Rp9,54 jt</p>
+        <p id="o-detail" class="mt-4 leading-relaxed text-stone-200 tabular-nums">DP Rp320 jt, pinjaman Rp1,28 M.</p>
+        <button type="button" data-wa="Halo, saya sudah coba kalkulator KPR rumah Alam Asri Residence. Boleh dibantu info proses KPR dan jadwal survei?" class="mt-8 cursor-pointer rounded-full bg-emerald-700 px-7 py-4 text-center font-black text-white transition hover:bg-emerald-600 active:scale-[0.98]">Diskusi KPR via WhatsApp</button>
+        <p class="mt-4 text-xs leading-relaxed text-stone-300">Estimasi anuitas, bukan penawaran bank. Persetujuan, bunga, dan appraisal mengikuti kebijakan bank.</p>
       </div>
     </div>
   </div>
@@ -222,61 +222,76 @@ const specs = [
   <div class="mt-8">
     {faqs.map(([q,a]) => (
       <details class="group border-b border-stone-200 py-5">
-        <summary class="flex cursor-pointer list-none items-start justify-between gap-4 text-base font-bold marker:hidden sm:text-lg"><span>{q}</span><span class="inline-block shrink-0 text-xl leading-none text-emerald-700 transition-transform group-open:rotate-45">+</span></summary>
+        <summary class="flex cursor-pointer select-none list-none items-start justify-between gap-4 text-base font-bold transition-colors hover:text-emerald-800 marker:hidden sm:text-lg"><span>{q}</span><span class="inline-block shrink-0 text-xl leading-none text-emerald-700 transition-transform group-open:rotate-45">+</span></summary>
         <p class="mt-3 leading-relaxed text-stone-600">{a}</p>
       </details>
     ))}
   </div>
-  <div class="mt-14 rounded-[2rem] bg-emerald-700 p-8 text-center text-white md:p-12">
+  <div class="mt-14 rounded-[2rem] bg-emerald-800 p-8 text-center text-white shadow-xl md:p-12">
     <h2 class="text-3xl font-black tracking-tight md:text-4xl">Rumah sebagus ini di LT 163 tidak lama di pasar.</h2>
-    <p class="mx-auto mt-3 max-w-xl text-white/85">Chat pemilik sekarang untuk jadwal survei minggu ini, cek SHM, dan nego harga terbaik.</p>
-    <button type="button" data-wa={DEFAULT_WA_MSG} class="mt-7 inline-block cursor-pointer rounded-full bg-white px-8 py-4 font-black text-emerald-900 hover:bg-emerald-50">Chat WhatsApp Pemilik →</button>
+    <p class="mx-auto mt-3 max-w-xl text-white/95">Chat pemilik sekarang untuk jadwal survei minggu ini, cek SHM, dan nego harga terbaik.</p>
+    <button type="button" data-wa={DEFAULT_WA_MSG} class="mt-7 inline-block cursor-pointer rounded-full bg-white px-8 py-4 font-black text-emerald-950 shadow-lg transition hover:bg-emerald-50 active:scale-[0.98]">Chat WhatsApp Pemilik →</button>
     <div class="mt-5 flex flex-wrap items-center justify-center gap-2 text-sm font-bold">
-      <button type="button" data-share class="cursor-pointer rounded-full bg-white/15 px-5 py-2.5 text-white hover:bg-white/25">Bagikan Listing</button>
-      <button type="button" data-copy-link class="cursor-pointer rounded-full bg-white/15 px-5 py-2.5 text-white hover:bg-white/25">Salin Link</button>
+      <button type="button" data-share class="cursor-pointer rounded-full bg-black/25 px-5 py-2.5 text-white ring-1 ring-white/25 transition hover:bg-black/35">Bagikan Listing</button>
+      <button type="button" data-copy-link class="cursor-pointer rounded-full bg-black/25 px-5 py-2.5 text-white ring-1 ring-white/25 transition hover:bg-black/35">Salin Link</button>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="border-t border-stone-200 bg-white pb-28 pt-10 md:pb-10">
-  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 text-sm text-stone-500 md:flex-row md:justify-between">
-    <p><b class="text-stone-900">JualRumahCimahiBandung</b> • Alam Asri Residence, Citeureup, Cimahi Utara 40512 (Perbatasan Bandung)</p>
-    <p>jualrumahcimahibandung.nicholash3ndra.workers.dev • Dijual langsung pemilik</p>
+<footer class="border-t border-stone-800 bg-stone-900 pt-12 pb-28 text-stone-200 md:pb-12">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
+      <div>
+        <a href="#" class="text-lg font-black tracking-tight text-white transition-opacity hover:opacity-85">Jual Rumah <span class="text-emerald-400">Cimahi Bandung</span></a>
+        <p class="mt-2 max-w-md text-sm leading-relaxed text-stone-300">Alam Asri Residence, Jl. Ciawitali, Citeureup, Cimahi Utara, Kota Cimahi, Bandung 40512</p>
+      </div>
+      <nav aria-label="Navigasi footer" class="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-stone-200">
+        <a href="#galeri" class="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-stone-800 hover:text-emerald-300">Galeri</a>
+        <a href="#spesifikasi" class="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-stone-800 hover:text-emerald-300">Spesifikasi</a>
+        <a href="#lokasi" class="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-stone-800 hover:text-emerald-300">Lokasi</a>
+        <a href="#kpr" class="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-stone-800 hover:text-emerald-300">Kalkulator KPR</a>
+        <a href="#faq" class="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-stone-800 hover:text-emerald-300">FAQ</a>
+      </nav>
+    </div>
+    <div class="mt-8 flex flex-col gap-3 border-t border-stone-800 pt-6 text-xs text-stone-300 sm:flex-row sm:items-center sm:justify-between md:pr-48">
+      <p>jualrumahcimahibandung.nicholash3ndra.workers.dev • Dijual langsung pemilik</p>
+      <a href="#" class="inline-flex w-fit items-center gap-1 rounded-lg px-2 py-1 font-bold text-stone-100 transition-colors hover:bg-stone-800 hover:text-emerald-300">Kembali ke atas ↑</a>
+    </div>
   </div>
 </footer>
 
 <!-- STICKY MOBILE CTA -->
-<div class="fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-stone-200 bg-white/95 px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur md:hidden">
-  <div><p class="text-xs font-semibold text-stone-500">Rp1,6 M Nego • LT 163</p><p class="font-black leading-none">Cicilan ±Rp9,54 jt/bln</p></div>
-  <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-700 px-6 py-3.5 font-black text-white shadow-lg shadow-emerald-700/30">WhatsApp</button>
+<div class="fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-stone-200 bg-white/95 px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-4px_20px_rgba(0,0,0,0.06)] backdrop-blur-md md:hidden">
+  <div><p class="text-xs font-semibold text-stone-600">Rp1,6 M Nego • LT 163</p><p class="font-black leading-none tabular-nums text-stone-900">Cicilan ±Rp9,54 jt/bln</p></div>
+  <button type="button" data-wa={DEFAULT_WA_MSG} class="cursor-pointer rounded-full bg-emerald-700 px-6 py-3.5 font-black text-white shadow-lg shadow-emerald-700/30 transition active:scale-[0.98]">WhatsApp</button>
 </div>
-<button type="button" data-wa={DEFAULT_WA_MSG} class="fixed bottom-6 right-6 z-50 hidden cursor-pointer rounded-full bg-emerald-600 px-6 py-4 font-black text-white shadow-2xl hover:bg-emerald-500 md:block">WhatsApp Pemilik</button>
+<button type="button" data-wa={DEFAULT_WA_MSG} class="fixed bottom-6 right-6 z-50 hidden cursor-pointer rounded-full bg-emerald-700 px-6 py-4 font-black text-white shadow-2xl ring-1 ring-white/20 transition hover:scale-105 hover:bg-emerald-800 active:scale-95 md:block">WhatsApp Pemilik</button>
 
 <dialog id="share-modal" class="m-auto w-[min(92vw,420px)] rounded-3xl border-0 bg-white p-6 text-stone-900 shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-sm focus:outline-none">
   <div class="flex items-center justify-between">
     <h3 class="text-lg font-black">Bagikan Listing Rumah</h3>
-    <button id="share-close" type="button" aria-label="Tutup" class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-stone-100 font-bold text-stone-600 hover:bg-stone-200">✕</button>
+    <button id="share-close" type="button" aria-label="Tutup" class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-stone-100 font-bold text-stone-700 transition hover:bg-stone-200">✕</button>
   </div>
-  <p class="mt-1 text-sm text-stone-500">Pilih platform untuk membagikan info rumah ini:</p>
+  <p class="mt-1 text-sm text-stone-600">Pilih platform untuk membagikan info rumah ini:</p>
   <div class="mt-4 grid grid-cols-2 gap-2.5 text-sm font-bold">
-    <a id="share-wa" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-emerald-600 px-4 py-3 text-center text-white hover:bg-emerald-700">WhatsApp</a>
-    <a id="share-tg" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-sky-500 px-4 py-3 text-center text-white hover:bg-sky-600">Telegram</a>
-    <a id="share-fb" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-blue-600 px-4 py-3 text-center text-white hover:bg-blue-700">Facebook</a>
-    <a id="share-x" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-stone-900 px-4 py-3 text-center text-white hover:bg-stone-800">X / Twitter</a>
+    <a id="share-wa" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-emerald-700 px-4 py-3 text-center text-white transition hover:bg-emerald-800">WhatsApp</a>
+    <a id="share-tg" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-sky-600 px-4 py-3 text-center text-white transition hover:bg-sky-700">Telegram</a>
+    <a id="share-fb" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-blue-700 px-4 py-3 text-center text-white transition hover:bg-blue-800">Facebook</a>
+    <a id="share-x" href="#" target="_blank" rel="noopener" class="rounded-2xl bg-stone-900 px-4 py-3 text-center text-white transition hover:bg-stone-800">X / Twitter</a>
   </div>
-  <button type="button" data-copy-link class="mt-3 w-full cursor-pointer rounded-2xl border border-stone-200 bg-stone-50 px-4 py-3 text-sm font-bold text-stone-800 hover:bg-stone-100">Salin Link</button>
+  <button type="button" data-copy-link class="mt-3 w-full cursor-pointer rounded-2xl border border-stone-200 bg-stone-50 px-4 py-3 text-sm font-bold text-stone-800 transition hover:bg-stone-100 active:scale-[0.98]">Salin Link</button>
 </dialog>
 
 <dialog id="lightbox" class="m-auto max-h-[94dvh] w-[min(94vw,1000px)] overflow-visible border-0 bg-transparent p-0 backdrop:bg-black/85 backdrop:backdrop-blur-sm focus:outline-none">
   <div id="lightbox-stage" class="flex max-h-[94dvh] flex-col items-center gap-3">
     <div class="relative flex min-h-0 w-full flex-1 items-center justify-center">
-      <button id="lightbox-prev" type="button" aria-label="Foto sebelumnya" class="absolute left-2 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-2xl font-bold text-white backdrop-blur hover:bg-black/80 md:left-4">‹</button>
+      <button id="lightbox-prev" type="button" aria-label="Foto sebelumnya" class="absolute left-2 z-10 flex h-10 w-10 cursor-pointer select-none items-center justify-center rounded-full bg-black/60 text-2xl font-bold text-white backdrop-blur transition hover:bg-black/80 md:left-4">‹</button>
       <img id="lightbox-img" alt="Foto rumah diperbesar" class="max-h-[76dvh] w-auto max-w-full rounded-2xl object-contain shadow-2xl" />
-      <button id="lightbox-next" type="button" aria-label="Foto berikutnya" class="absolute right-2 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-2xl font-bold text-white backdrop-blur hover:bg-black/80 md:right-4">›</button>
+      <button id="lightbox-next" type="button" aria-label="Foto berikutnya" class="absolute right-2 z-10 flex h-10 w-10 cursor-pointer select-none items-center justify-center rounded-full bg-black/60 text-2xl font-bold text-white backdrop-blur transition hover:bg-black/80 md:right-4">›</button>
     </div>
     <p id="lightbox-cap" class="px-2 text-center text-sm font-semibold text-white md:text-base"></p>
-    <button id="lightbox-close" type="button" class="rounded-full bg-white px-6 py-2 text-sm font-black text-stone-900 shadow-lg hover:bg-stone-100">Tutup</button>
+    <button id="lightbox-close" type="button" class="cursor-pointer rounded-full bg-white px-6 py-2 text-sm font-black text-stone-900 shadow-lg ring-1 ring-black/10 transition hover:bg-stone-100 active:scale-[0.98]">Tutup</button>
   </div>
 </dialog>
 
@@ -307,10 +322,17 @@ const specs = [
   }
 
   items.forEach((el, idx) => {
-    el.addEventListener('click', () => {
+    const openItem = () => {
       showSlide(idx);
       document.body.style.overflow = 'hidden';
       dialog.showModal();
+    };
+    el.addEventListener('click', openItem);
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openItem();
+      }
     });
   });
 
