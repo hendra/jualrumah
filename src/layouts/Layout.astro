@@ -20,6 +20,7 @@ const schema = {
       "image": [ogImage.href, heroImage.href],
       "datePosted": "2026-12-22",
       "dateModified": today,
+      "areaServed": ["Cimahi", "Bandung", "Bandung Barat"],
       "offers": {
         "@type": "Offer",
         "price": property.priceIDR,
@@ -33,7 +34,7 @@ const schema = {
       },
       "about": {
         "@type": "SingleFamilyResidence",
-        "name": "Rumah Alam Asri Residence Cimahi Utara",
+        "name": "Rumah Alam Asri Residence Cimahi Utara Bandung",
         "numberOfBedrooms": property.beds,
         "numberOfBathroomsTotal": property.baths,
         "yearBuilt": property.built,
@@ -72,8 +73,8 @@ const schema = {
     },
     {
       "@type": "VideoObject",
-      "name": "Video Tour Rumah Dijual di Alam Asri Residence Cimahi Utara",
-      "description": "Tur interior dan eksterior rumah siap huni LT 163 m² LB 130 m² di Citeureup, Cimahi Utara, sekitar 500 m dari Pemkot Cimahi.",
+      "name": "Video Tour Rumah Dijual di Alam Asri Residence Cimahi Utara Bandung",
+      "description": "Tur interior dan eksterior rumah siap huni semi furnish LT 163 m² LB 130 m² di Citeureup, Cimahi Utara Bandung, sekitar 500 m dari Pemkot Cimahi dengan akses mudah ke Tol Pasteur dan Bandung Kota.",
       "thumbnailUrl": [ogImage.href],
       "contentUrl": videoUrl.href,
       "uploadDate": "2026-12-22"
@@ -100,28 +101,29 @@ const schema = {
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
   <meta name="description" content={description} />
+  <meta name="keywords" content="jual rumah cimahi, jual rumah bandung, jual rumah cimahi utara, rumah dijual cimahi bandung, alam asri residence cimahi, rumah dekat pasteur bandung, rumah shm cimahi bandung, rumah siap huni semi furnish bandung" />
   <link rel="canonical" href={canonical} />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
-  <meta property="og:site_name" content="JualRumahCimahi" />
+  <meta property="og:site_name" content="JualRumahCimahiBandung" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Jual Rumah Cimahi Utara Alam Asri Residence LT 163 m² LB 130 m² SHM Rp1,6 M Nego" />
+  <meta property="og:image:alt" content="Jual Rumah Alam Asri Residence Cimahi Utara Bandung LT 163 m² LB 130 m² SHM Rp1,6 M Nego" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImage} />
-  <meta name="twitter:image:alt" content="Rumah dijual di Alam Asri Residence Cimahi Utara LT 163 SHM" />
+  <meta name="twitter:image:alt" content="Rumah siap huni semi furnish Alam Asri Residence Cimahi Utara Bandung LT 163 SHM" />
 
   <meta name="geo.region" content="ID-JB" />
-  <meta name="geo.placename" content={`${property.district}, ${property.city}`} />
+  <meta name="geo.placename" content={`${property.district}, ${property.city}, Bandung`} />
   <meta name="geo.position" content={`${property.lat};${property.lng}`} />
   <meta name="ICBM" content={`${property.lat}, ${property.lng}`} />
 

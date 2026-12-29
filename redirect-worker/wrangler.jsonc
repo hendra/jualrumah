@@ -1,0 +1,6 @@
+{
+  // Deploy 301 redirect from old URL: npx wrangler deploy --config redirect-worker/wrangler.jsonc
+  "name": "jualrumahcimahi",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01"
+}

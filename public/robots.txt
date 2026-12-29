@@ -16,4 +16,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://jualrumahcimahi.nicholash3ndra.workers.dev/sitemap-index.xml
+Sitemap: https://jualrumahcimahibandung.nicholash3ndra.workers.dev/sitemap-index.xml
