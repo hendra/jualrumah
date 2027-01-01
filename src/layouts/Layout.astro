@@ -129,6 +129,15 @@ const schema = {
 
   <link rel="preload" as="image" href="/images/fasad-rumah-dijual-cimahi.webp" type="image/webp" fetchpriority="high" />
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+  <!-- Google tag (gtag.js) -->
+  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-D4793D754J"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D4793D754J');
+  </script>
 </head>
 <body class="bg-stone-50 text-stone-900 antialiased"><slot /></body>
 </html>
